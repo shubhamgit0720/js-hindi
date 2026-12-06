@@ -13,7 +13,7 @@ console.log(3
  let isLoggedIn = false
  let state = null
  let State;
- 
+
  // # premitive data_types
  // number => 2 to power 53
  // bigint use for number (trading, stock market, facebook)
